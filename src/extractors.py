@@ -7,11 +7,10 @@ Runs several independent extraction paths over the same PDF:
   - PyMuPDF (fitz)
   - pdfplumber
 
-A phrase that shows up identically across all of these (as it did for
-29067.pdf) means the anomaly is a genuine property of the PDF's text layer,
-not a quirk of one particular parser. A phrase that appears in only SOME
-extractors is its own signal (parser-specific rendering trick) and is
-reported as such.
+A phrase that shows up identically across all of these means the anomaly is
+a genuine property of the PDF's text layer, not a quirk of one particular
+parser. A phrase that appears in only SOME extractors is its own signal
+(parser-specific rendering trick) and is reported as such.
 """
 import shutil
 import subprocess

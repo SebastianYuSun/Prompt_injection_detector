@@ -29,7 +29,7 @@ neurips2026:
   #                              review and a manual copy-paste of what you can
   #                              select in a normal PDF viewer. <PAPER_ID> must
   #                              match the PDF's filename stem you pass on the
-  #                              CLI (paper_id_29067/ for `... main.py 29067.pdf`).
+  #                              CLI (paper_id_12345/ for `... main.py 12345.pdf`).
   #                              Used for the side-by-side manual-copy-vs-tool-
   #                              extraction comparison in the report.
   #

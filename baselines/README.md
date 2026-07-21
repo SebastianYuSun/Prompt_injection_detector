@@ -11,13 +11,13 @@ baselines/neurips2026/
     template_manual_copy.txt    one .txt - manual copy-paste of its visible text
     no_injection.png            any number of .png/.jpg - manual search screenshots (negative control)
 
-  paper_id_29067/
-    29067.pdf                   one .pdf - the paper under review
-    29067.txt                   one .txt - manual copy-paste of its visible text
-    injection_1.png             any number of .png/.jpg - manual search/copy-paste screenshots
-    injection_2.png
+  paper_id_12345/
+    12345.pdf                   one .pdf - the paper under review
+    12345.txt                   one .txt - manual copy-paste of its visible text
+    evidence_1.png               any number of .png/.jpg - manual search/copy-paste screenshots
+    evidence_2.png
 
-  paper_id_30412/                <- another paper, same pattern
+  paper_id_67890/                <- another paper, same pattern
     ...
 ```
 
@@ -40,7 +40,7 @@ flagged phrase turns up nothing in a clean document.
 
 One folder per paper you're reviewing. **`<PAPER_ID>` must equal the filename
 stem of the PDF you pass on the CLI** — running
-`python -m src.main /anywhere/29067.pdf` looks for `paper_id_29067/`.
+`python -m src.main /anywhere/12345.pdf` looks for `paper_id_12345/`.
 
 - **the `.pdf`** — a copy of the paper (kept here for your own reference; the
   scan itself always reads from whatever path you pass on the CLI).

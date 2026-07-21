@@ -2,16 +2,16 @@
 """
 CLI entrypoint.
 
-    python -m src.main /path/to/29067.pdf --conference neurips2026
+    python -m src.main /path/to/12345.pdf --conference neurips2026
 
-The paper ID is derived from the PDF's filename stem (29067.pdf -> "29067")
-and used to look up baselines/<conference>/paper_id_29067/ for your manual
+The paper ID is derived from the PDF's filename stem (12345.pdf -> "12345")
+and used to look up baselines/<conference>/paper_id_12345/ for your manual
 copy-paste comparison. That folder and the CLI pdf's filename stem must
 match. See baselines/README.md for the expected layout.
 
-Writes the report to <output_dir>/<conference>/<paper_stem>/report.md plus
-any rendered suspect-page PNGs next to it. <output_dir> is gitignored (see
-.gitignore) - reports are never committed.
+Writes report.md and report.html to <output_dir>/<conference>/<paper_stem>/
+plus any rendered suspect-page PNGs next to them. <output_dir> is gitignored
+(see .gitignore) - reports are never committed.
 
 The paper itself is read from wherever you point the CLI argument; it is
 never copied into this repo by this script.
