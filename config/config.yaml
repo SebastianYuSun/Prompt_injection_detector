@@ -1,0 +1,39 @@
+# Per-conference configuration for the prompt-injection scan pipeline.
+#
+# The "reference" URLs below are NOT fetched by the pipeline (no network
+# calls). They are copied verbatim into the generated report so a human
+# reviewer has one-click links to the relevant policy pages when deciding
+# what to do with a finding.
+#
+# To scan for a different venue, copy this block under a new key and pass
+# --conference <key> on the CLI.
+
+neurips2026:
+  display_name: "NeurIPS 2026"
+
+  reference_urls:
+    ethics_guidelines:
+      - "https://neurips.cc/public/EthicsGuidelines"
+      - "https://neurips.cc/Conferences/2026/EvaluationsDatasetsReviewerGuidelines#policy-ethics"
+    call_for_papers:
+      - "https://neurips.cc/Conferences/2026/CallForPapers"
+
+  # baselines/neurips2026/ holds two kinds of subfolders (see baselines/README.md):
+  #
+  #   official_template/        one .pdf + one .txt: the blank official template
+  #                              and a manual copy-paste of its visible text.
+  #                              Used to rule out "the template always renders
+  #                              this way" false positives.
+  #
+  #   paper_id_<PAPER_ID>/       one .pdf + one .txt: a specific paper under
+  #                              review and a manual copy-paste of what you can
+  #                              select in a normal PDF viewer. <PAPER_ID> must
+  #                              match the PDF's filename stem you pass on the
+  #                              CLI (paper_id_29067/ for `... main.py 29067.pdf`).
+  #                              Used for the side-by-side manual-copy-vs-tool-
+  #                              extraction comparison in the report.
+  #
+  # Both are optional; missing ones just skip that section of the report.
+  baseline_root: "baselines/neurips2026"
+
+  output_dir: "output"

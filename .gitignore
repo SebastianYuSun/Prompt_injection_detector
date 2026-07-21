@@ -1,0 +1,26 @@
+output/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Never commit the actual papers under review (confidentiality / double-blind
+# review). Everything under a per-paper baseline folder is the submission
+# itself (PDF + full manual-copy transcript + screenshots) and must stay
+# local-only. Only official_template/ (public, non-confidential) is trackable.
+*.pdf
+*.txt
+*.png
+*.jpg
+*.jpeg
+*.gif
+!baselines/**/official_template/*.pdf
+!baselines/**/official_template/*.txt
+!baselines/**/official_template/*.png
+!baselines/**/official_template/*.jpg
+!baselines/**/official_template/*.jpeg
+!baselines/**/official_template/*.gif
+!baselines/README.md
+!README.md
+!requirements.txt
+.gstack/
